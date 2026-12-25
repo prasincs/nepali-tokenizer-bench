@@ -37,3 +37,18 @@ jobs:
             --with "huggingface-hub>=0.28,<2" \
             --with "matplotlib>=3.9,<4" \
             pytest -q tests/test_metrics.py
+
+      - name: Smoke-test bench.py end-to-end into /tmp/smoke
+        run: |
+          uv run --find-links /tmp/akshar-links.html \
+            --with "akshar-native==0.82.0" \
+            --with "akshar-sdk==0.82.0" \
+            --with "transformers>=4.48,<6" \
+            --with "sentencepiece>=0.2,<0.3" \
+            --with "tiktoken>=0.8,<1" \
+            --with "datasets>=3.0,<5" \
+            --with "protobuf>=5.0,<7" \
+            --with "huggingface-hub>=0.28,<2" \
+            --with "matplotlib>=3.9,<4" \
+            python bench.py --offline --only openai-o200k --trials 5 --no-charts --out-dir /tmp/smoke
+          test -s /tmp/smoke/leaderboard.json && test -s /tmp/smoke/LEADERBOARD.md

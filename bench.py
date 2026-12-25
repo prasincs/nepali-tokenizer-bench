@@ -666,7 +666,7 @@ def generate_charts(
     plt.close(fig)
 
 
-def write_markdown_leaderboard(results: list[TokenizerResult], akshar_stats: dict[str, Any], meta: dict[str, Any]) -> str:
+def write_markdown_leaderboard(results: list[TokenizerResult], akshar_stats: dict[str, Any], meta: dict[str, Any], out_dir: Path = RESULTS_DIR) -> str:
     ordered = sorted(results, key=lambda r: r.hf_statutory_np_tok_per_word)
     lines = [
         "# Nepali Legal & Mixed-Script Tokenizer Leaderboard",
@@ -725,8 +725,8 @@ def write_markdown_leaderboard(results: list[TokenizerResult], akshar_stats: dic
         ]
     )
     md = "\n".join(lines)
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
-    (RESULTS_DIR / "LEADERBOARD.md").write_text(md, encoding="utf-8")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "LEADERBOARD.md").write_text(md, encoding="utf-8")
     return md
 
 
@@ -737,6 +737,7 @@ def main() -> None:
     parser.add_argument("--offline", action="store_true", help="Run 100% offline using cached tokenizers and bundled synthetic statutory corpus")
     parser.add_argument("--trials", type=int, default=15, help="Number of timed encoding trials for median speed")
     parser.add_argument("--no-charts", action="store_true", help="Skip chart generation")
+    parser.add_argument("--out-dir", type=Path, default=RESULTS_DIR, help="Output directory for leaderboard.json and LEADERBOARD.md")
     args = parser.parse_args()
 
     direct, akshar_pkg_ver = load_akshar()
@@ -1015,11 +1016,11 @@ def main() -> None:
         "skipped": skipped,
     }
 
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    args.out_dir.mkdir(parents=True, exist_ok=True)
     payload = {"meta": meta, "akshar": akshar_stats, "results": [asdict(r) for r in results]}
-    (RESULTS_DIR / "leaderboard.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    (args.out_dir / "leaderboard.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
-    md = write_markdown_leaderboard(results, akshar_stats, meta)
+    md = write_markdown_leaderboard(results, akshar_stats, meta, out_dir=args.out_dir)
     if not args.no_charts and results:
         short_label = "355 Nepal Law QA Docs, Markdown-Stripped" if not args.offline else "Synthetic Legal Slice"
         generate_charts(results, akshar_stats, short_label, parallel_short)
