@@ -1,6 +1,7 @@
 # `nepali-tokenizer-bench`
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/prasincs/nepali-tokenizer-bench/blob/main/colab/nepali_tokenizer_benchmark.ipynb)
+[![Try akshar + Fine-Tune](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/prasincs/nepali-tokenizer-bench/blob/main/colab/try_akshar_and_finetune.ipynb)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE-MIT)
 
 An open, reproducible, zero-Rust benchmark of **17 revision-pinned Nepali, Indic, and frontier multilingual LLM tokenizers** across **355 grounded synthetic Nepali legal QA docs** (`chhatramani/nepal-legal-qa-benchmark_v1`, CC-BY-4.0, generated from 9 Nepali statutes, Markdown-stripped), **214 unique parallel Nepali↔English pairs** (16 literal legal clauses + 198 deduplicated `Helsinki-NLP/opus-100` `en-ne` test pairs, `2,788` English tokens), **18 multi-font legacy TTF/PUA legal clauses** (*Preeti*, *Fontasy Himali TT*, *PCS NEPALI*, and *PUA `U+F0xx`*), code-mixed legal citations, and Romanized Nepali — powered upstream by [**`akshar`**](https://github.com/prasincs/akshar) `v0.82.0`.
