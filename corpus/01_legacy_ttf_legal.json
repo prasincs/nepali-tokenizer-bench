@@ -1,0 +1,113 @@
+{
+  "description": "Synthetic, zero-PII multi-font legacy Nepali TTF legal clauses (Preeti, Fontasy Himali TT, PCS NEPALI, and PUA U+F0xx-lifted Preeti) with independent expected_unicode ground truth for non-circular AksharaErrorTaxonomy evaluation.",
+  "samples": [
+    {
+      "id": "rajpatra_preeti_01",
+      "expected_font": "preeti",
+      "raw": "g]kfn ;/sf/sf] lg0f{o cg';f/ ldlt @)*!÷)$÷!% b]lv of] lgodfjnL nfu' x'g]5 .",
+      "expected_unicode": "नेपाल सरकारको निर्णय अनुसार मिति २०८१/०४/१५ देखि यो नियमावली लागु हुनेछ ।"
+    },
+    {
+      "id": "constitution_preeti_02",
+      "expected_font": "preeti",
+      "raw": ";+ljwfg adf]lhd ;j} gful/s sfg'gsf] b[li6df ;dfg x'g]5g\\ / s;}nfO{ e]befj ul/g] 5}g .",
+      "expected_unicode": "संविधान बमोजिम सवै नागरिक कानुनको दृष्टिमा समान हुनेछन् र कसैलाई भेदभाव गरिने छैन ।"
+    },
+    {
+      "id": "supreme_court_preeti_03",
+      "expected_font": "preeti",
+      "raw": ";jf]{Rr cbfntsf] ;+o'Qm Ohnf;af6 hf/L ePsf] k/dfb]z lg0f{o sfof{Gjog ug'{kg]{5 .",
+      "expected_unicode": "सर्वोच्च अदालतको संयुक्त इजलासबाट जारी भएको परमादेश निर्णय कार्यान्वयन गर्नुपर्नेछ ।"
+    },
+    {
+      "id": "civil_code_preeti_04",
+      "expected_font": "preeti",
+      "raw": "d'n'sL b]jfgL ;+lxtf, @)&$ sf] bkmf %!@ adf]lhd s/f/sf] kl/kfngf ug'{ clgjfo{ 5 .",
+      "expected_unicode": "मुलुकी देवानी संहिता, २०७४ को दफा ५१२ बमोजिम करारको परिपालना गर्नु अनिवार्य छ ।"
+    },
+    {
+      "id": "nrb_directive_preeti_05",
+      "expected_font": "preeti",
+      "raw": "g]kfn /fi6« a}+ssf] PsLs[t lgb]{zg cg';f/ k'FhL sf]if cg'kft sfod /fVg'kg]{5 .",
+      "expected_unicode": "नेपाल राष्ट्र बैंकको एकीकृत निर्देशन अनुसार पुँजी कोष अनुपात कायम राख्नुपर्नेछ ।"
+    },
+    {
+      "id": "land_revenue_preeti_06",
+      "expected_font": "preeti",
+      "raw": "hUuf wgL k|df0f k'hf{ / dfnkf]t sfof{nosf] clen]v cg';f/ xs bfjL k|dfl0ft x'g]5 .",
+      "expected_unicode": "जग्गा धनी प्रमाण पुर्जा र मालपोत कार्यालयको अभिलेख अनुसार हक दावी प्रमाणित हुनेछ ।"
+    },
+    {
+      "id": "civil_proc_preeti_07",
+      "expected_font": "preeti",
+      "raw": "k|ltjfbLn] d'2fsf] k|ltpQ/ kq @) lbgleq cbfntdf k]z ul/;Sg'kg]{ sfg'gL Joj:yf 5 .",
+      "expected_unicode": "प्रतिवादीले मुद्दाको प्रतिउत्तर पत्र २० दिनभित्र अदालतमा पेश गरिसक्नुपर्ने कानुनी व्यवस्था छ ।"
+    },
+    {
+      "id": "procurement_preeti_08",
+      "expected_font": "preeti",
+      "raw": ";fj{hlgs vl/b P]g, @)^# sf] k|lqmof k'/f gu/L 7]Ssf ;Demf}tf ug{ kfOg] 5}g .",
+      "expected_unicode": "सार्वजनिक खरिद ऐन, २०६३ को प्रक्रिया पुरा नगरी ठेक्का सम्झौता गर्न पाइने छैन ।"
+    },
+    {
+      "id": "evidence_preeti_09",
+      "expected_font": "preeti",
+      "raw": "k|df0f P]g, @)#! adf]lhd cbfntdf k]z ul/Psf] lnvt k|df0f :jLsfo{ x'g]5 .",
+      "expected_unicode": "प्रमाण ऐन, २०३१ बमोजिम अदालतमा पेश गरिएको लिखत प्रमाण स्वीकार्य हुनेछ ।"
+    },
+    {
+      "id": "company_preeti_10",
+      "expected_font": "preeti",
+      "raw": "sDkgL P]g, @)^# cg';f/ jflif{s ;fwf/0f ;efsf] lg0f{o /lhi6«f/sf] sfof{nodf k]z ug'{kg]{5 .",
+      "expected_unicode": "कम्पनी ऐन, २०६३ अनुसार वार्षिक साधारण सभाको निर्णय रजिष्ट्रारको कार्यालयमा पेश गर्नुपर्नेछ ।"
+    },
+    {
+      "id": "local_gov_preeti_11",
+      "expected_font": "preeti",
+      "raw": ":yfgLo ;/sf/ ;~rfng P]g, @)&$ adf]lhd j8f sfof{non] l;kmfl/; k|bfg ug]{5 .",
+      "expected_unicode": "स्थानीय सरकार सञ्चालन ऐन, २०७४ बमोजिम वडा कार्यालयले सिफारिस प्रदान गर्नेछ ।"
+    },
+    {
+      "id": "tax_preeti_12",
+      "expected_font": "preeti",
+      "raw": "cfos/ P]g, @)%* adf]lhd s/bftfn] cfly{s jif{ ;dfKt ePsf] tLg dlxgfleq cfoljj/0f a'emfpg'kg]{5 .",
+      "expected_unicode": "आयकर ऐन, २०५८ बमोजिम करदाताले आर्थिक वर्ष समाप्त भएको तीन महिनाभित्र आयविवरण बुझाउनुपर्नेछ ।"
+    },
+    {
+      "id": "himali_13",
+      "expected_font": "fontasy_himali_tt",
+      "raw": "*f= /fd ;/sf/ g]kfn /fi^«",
+      "expected_unicode": "डा. राम सरकार नेपाल राष्ट्र"
+    },
+    {
+      "id": "himali_14",
+      "expected_font": "fontasy_himali_tt",
+      "raw": "(1) g]kfn ;/sf/ (2) /fi^« a}+s lgb]{zg=",
+      "expected_unicode": "(१) नेपाल सरकार (२) राष्ट्र बैंक निर्देशन."
+    },
+    {
+      "id": "pcs_nepali_15",
+      "expected_font": "pcs_nepali",
+      "raw": "k<df)f lg)f{o (1) g]kfn ;/sf/",
+      "expected_unicode": "प्रमाण निर्णय (१) नेपाल सरकार"
+    },
+    {
+      "id": "pcs_nepali_16",
+      "expected_font": "pcs_nepali",
+      "raw": "(1) k<df)f P]g adf]lhd cbfntsf] lg)f{o",
+      "expected_unicode": "(१) प्रमाण ऐन बमोजिम अदालतको निर्णय"
+    },
+    {
+      "id": "pua_preeti_17",
+      "expected_font": "preeti",
+      "raw": "\uf067\uf05d\uf06b\uf066\uf06e \uf03b\uf02f\uf073\uf066\uf02f\uf073\uf066\uf05d \uf06c\uf067\uf030\uf066\uf07b\uf06f",
+      "expected_unicode": "नेपाल सरकारको निर्णय"
+    },
+    {
+      "id": "pua_preeti_18",
+      "expected_font": "preeti",
+      "raw": "\uf03b\uf02b\uf06c\uf06a\uf077\uf066\uf067 \uf061\uf064\uf066\uf05d\uf06c\uf068\uf064 \uf03b\uf06a\uf07d \uf067\uf066\uf075\uf06c\uf02f\uf073",
+      "expected_unicode": "संविधान बमोजिम सवै नागरिक"
+    }
+  ]
+}

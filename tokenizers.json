@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "description": "Declarative, revision-pinned registry of 17 Nepali, Indic, and frontier multilingual tokenizers evaluated by nepali-tokenizer-bench. Submit a PR adding 1 object here to join the leaderboard!",
+  "tokenizers": [
+    {
+      "id": "himalaya-bpe-128k",
+      "label": "HimalayaAI BPE-128k",
+      "repo": "himalaya-ai/nepali-tokenizer-bpe-128k-5b",
+      "revision": "c525ebe0b8f72705e549e6e62d36fb1b6a495df3",
+      "filename": "himalaya-ai_nepali-tokenizer-corpus-128000.model",
+      "backend": "spm",
+      "family": "Himalaya AI",
+      "notes": "SentencePiece BPE 128k trained on 5B Nepali tokens (standalone tokenizer)"
+    },
+    {
+      "id": "himalaya-bpe-100k",
+      "label": "HimalayaAI BPE-100k",
+      "repo": "himalaya-ai/nepali-tokenizer-bpe-100k-5b",
+      "revision": "83beb6d9e7a9af6f8449399aa5e16b438f7cf396",
+      "filename": "himalaya-ai_nepali-tokenizer-corpus-100000.model",
+      "backend": "spm",
+      "family": "Himalaya AI",
+      "notes": "SentencePiece BPE 100k trained on 5B Nepali tokens (standalone tokenizer)"
+    },
+    {
+      "id": "himalaya-bpe-64k",
+      "label": "HimalayaAI BPE-64k",
+      "repo": "himalaya-ai/nepali-tokenizer-bpe-64k-5b",
+      "revision": "1c39f7a61b78211e3c5bce64e29b5ffd10b438d5",
+      "filename": "himalaya-ai_nepali-tokenizer-corpus-64000.model",
+      "backend": "spm",
+      "family": "Himalaya AI",
+      "notes": "SentencePiece BPE 64k trained on 5B Nepali tokens (standalone tokenizer)"
+    },
+    {
+      "id": "sarvam-1",
+      "label": "Sarvam-1 (68k Indic)",
+      "repo": "sarvamai/sarvam-1",
+      "revision": "e9607337286ddf496d4a2562b194e489dcf3feea",
+      "backend": "hf",
+      "family": "Sarvam AI",
+      "notes": "68k Indic-first tokenizer (10 Indian languages incl. Devanagari)"
+    },
+    {
+      "id": "indicbert-v2",
+      "label": "IndicBERTv2 (AI4Bharat)",
+      "repo": "ai4bharat/IndicBERTv2-MLM-only",
+      "revision": "8598f13fe52443bc3fc054fcd665944560145b5c",
+      "backend": "hf",
+      "family": "AI4Bharat",
+      "max_seq_len": 512,
+      "notes": "250k Indic + English WordPiece (512-token encoder model)"
+    },
+    {
+      "id": "gemma-4",
+      "label": "Gemma 4 (262k)",
+      "repo": "unsloth/gemma-4-E2B-it",
+      "revision": "d36bdd3855c82a6a1a23f7c459b749f5724ae75d",
+      "backend": "hf",
+      "family": "Google Gemma",
+      "notes": "262k SentencePiece tokenizer (ungated Gemma 4 mirror)"
+    },
+    {
+      "id": "gemma-3",
+      "label": "Gemma 3 (262k)",
+      "repo": "unsloth/gemma-3-1b-it",
+      "revision": "5b11413a10db4e486ef16a20101fd028f8f2499c",
+      "backend": "hf",
+      "family": "Google Gemma",
+      "notes": "262k SentencePiece tokenizer (ungated Gemma 3 mirror)"
+    },
+    {
+      "id": "xlm-roberta-base",
+      "label": "XLM-RoBERTa-base",
+      "repo": "xlm-roberta-base",
+      "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+      "backend": "hf",
+      "family": "Meta / XLM-R",
+      "max_seq_len": 512,
+      "notes": "250k multilingual SentencePiece Unigram (512-token encoder; replaces U+200D ZWJ with space)"
+    },
+    {
+      "id": "nepberta",
+      "label": "NepBERTa",
+      "repo": "NepBERTa/NepBERTa",
+      "revision": "1b8293fd5ed883081619e9895540c58eb740e7d0",
+      "backend": "hf",
+      "family": "NepBERTa",
+      "max_seq_len": 512,
+      "monolingual_nepali": true,
+      "notes": "30k Nepali-only WordPiece (512-token encoder; strip_accents deletes Devanagari matras)"
+    },
+    {
+      "id": "openai-o200k",
+      "label": "OpenAI o200k_base (GPT-4o)",
+      "repo": "o200k_base",
+      "backend": "tiktoken",
+      "family": "OpenAI",
+      "notes": "200k byte-level BPE used by GPT-4o / o1 / o3"
+    },
+    {
+      "id": "openai-cl100k",
+      "label": "OpenAI cl100k_base (GPT-4)",
+      "repo": "cl100k_base",
+      "backend": "tiktoken",
+      "family": "OpenAI",
+      "notes": "100k byte-level BPE used by GPT-4 / GPT-3.5"
+    },
+    {
+      "id": "qwen3-nepali-sidskarki",
+      "label": "Qwen3-Nepali (sidskarki)",
+      "repo": "sidskarki/qwen3-nepali-tokenizer",
+      "revision": "d44a353d1f9e1c3efb9a308f1278529b0ce68415",
+      "backend": "hf",
+      "family": "Qwen3 + Delta",
+      "notes": "Qwen3 151k + ~15k Nepali tokens added without leading-space G-prefixes"
+    },
+    {
+      "id": "qwen35-0.8b",
+      "label": "Qwen3.5-0.8B (248k)",
+      "repo": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "backend": "hf",
+      "family": "Qwen3.5",
+      "notes": "248k multilingual BPE (Qwen3.5 generation)"
+    },
+    {
+      "id": "qwen3-1.7b",
+      "label": "Qwen3-1.7B",
+      "repo": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "backend": "hf",
+      "family": "Qwen3",
+      "notes": "151k byte-level BPE (base of NyayaLM-1.7B)"
+    },
+    {
+      "id": "qwen25-0.5b",
+      "label": "Qwen2.5-0.5B",
+      "repo": "Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "backend": "hf",
+      "family": "Qwen2.5",
+      "notes": "151k byte-level BPE baseline"
+    },
+    {
+      "id": "deepseek-v3",
+      "label": "DeepSeek-V3 / R1",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "revision": "e815299b0bcbac849fa540c768ef21845365c9eb",
+      "backend": "hf",
+      "family": "DeepSeek",
+      "notes": "128k byte-level BPE"
+    },
+    {
+      "id": "llama-3",
+      "label": "Llama 3.2 (128k)",
+      "repo": "unsloth/Llama-3.2-1B-Instruct",
+      "revision": "5a8abab4a5d6f164389b1079fb721cfab8d7126c",
+      "backend": "hf",
+      "family": "Meta Llama",
+      "notes": "128k tiktoken-style BPE (\\p{L}+ pre-tokenizer excludes \\p{M} matras)"
+    }
+  ]
+}

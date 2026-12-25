@@ -1,0 +1,39 @@
+name: Benchmark Schema & Unit Tests
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Validate Registry & Unit Tests (Zero Rust)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Fetch pinned akshar zero-Rust release wheel index
+        run: |
+          curl -fsSL https://github.com/prasincs/akshar/releases/download/v0.82.0/pip-links.html -o /tmp/akshar-links.html
+
+      - name: Run unit tests & README/leaderboard drift check
+        run: |
+          uv run --find-links /tmp/akshar-links.html \
+            --with "akshar-native==0.82.0" \
+            --with "akshar-sdk==0.82.0" \
+            --with "pytest>=8,<9" \
+            --with "transformers>=4.48,<6" \
+            --with "sentencepiece>=0.2,<0.3" \
+            --with "tiktoken>=0.8,<1" \
+            --with "datasets>=3.0,<5" \
+            --with "protobuf>=5.0,<7" \
+            --with "huggingface-hub>=0.28,<2" \
+            --with "matplotlib>=3.9,<4" \
+            pytest -q tests/test_metrics.py
