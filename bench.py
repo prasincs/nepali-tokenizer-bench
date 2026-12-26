@@ -734,7 +734,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Reproducible Nepali Legal & Mixed-Script Tokenizer Benchmark")
     parser.add_argument("--registry", type=Path, default=ROOT / "tokenizers.json", help="Path to tokenizers.json")
     parser.add_argument("--only", nargs="*", help="Optional subset of tokenizer IDs to run")
-    parser.add_argument("--offline", action="store_true", help="Run 100% offline using cached tokenizers and bundled synthetic statutory corpus")
+    parser.add_argument("--offline", action="store_true", help="Run 100%% offline using cached tokenizers and bundled synthetic statutory corpus")
     parser.add_argument("--trials", type=int, default=15, help="Number of timed encoding trials for median speed")
     parser.add_argument("--no-charts", action="store_true", help="Skip chart generation")
     parser.add_argument("--out-dir", type=Path, default=RESULTS_DIR, help="Output directory for leaderboard.json and LEADERBOARD.md")
